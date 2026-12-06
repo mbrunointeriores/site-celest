@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Celest Alfaiataria | Alfaiataria Feminina e Vestidos de Festa Sob Medida em Rio Largo e Maceió</title>
+  <meta name="description" content="A Celest Alfaiataria é um ateliê especializado em alfaiataria feminina, vestidos de festa, madrinhas, moda infantil/juvenil e uniformes corporativos sob medida em Rio Largo (AL), Maceió e todo o Brasil." />
+  <link rel="canonical" href="https://celestalfaiataria.com.br/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Celest Alfaiataria | Alfaiataria Feminina e Vestidos de Festa Sob Medida" />
+  <meta property="og:description" content="Modelagem exclusiva, tecidos selecionados e caimento impecável. Atendimento presencial em Rio Largo (AL) e on-line para Maceió e todo o Brasil." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://celestalfaiataria.com.br/" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Dados Estruturados SEO Local (LocalBusiness) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Celest Alfaiataria",
+    "url": "https://celestalfaiataria.com.br/",
+    "email": "celestalfaiataria@gmail.com",
+    "telephone": "+55-82-99612-7483",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Napoleão Viana, Nazareno",
+      "addressLocality": "Rio Largo",
+      "addressRegion": "AL",
+      "addressCountry": "BR"
+    },
+    "areaServed": ["Rio Largo", "Maceió", "Satuba", "Marechal Deodoro", "Brasil"],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/celestalfaiataria/"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "12"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --bg-alt: #F2EDE6;
+      --surface: #FFFFFF;
+      --ink: #1F1D1B;
+      --muted: #665F58;
+      --accent: #8C6D4E;
+      --accent-dark: #6E543B;
+      --border: #E6DFD5;
+      --radius: 12px;
+      --shadow: 0 12px 32px rgba(31, 29, 27, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 500;
+      line-height: 1.15;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: min(1160px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 245, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+      gap: 20px;
+    }
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.65rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .brand span {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.28em;
+      color: var(--accent);
+      margin-top: -2px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+    .btn-primary {
+      background: var(--ink);
+      color: #FFF;
+    }
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+    .btn-outline {
+      border-color: var(--ink);
+      color: var(--ink);
+      background: transparent;
+    }
+    .btn-outline:hover {
+      background: var(--ink);
+      color: #FFF;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 84px;
+      background: linear-gradient(180deg, var(--bg) 0%, var(--bg-alt) 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--accent);
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 4.6vw, 4rem);
+      margin-bottom: 20px;
+      color: var(--ink);
+    }
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 32px;
+      max-width: 540px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    .hero-collage {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .hero-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      aspect-ratio: 3 / 4;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+    .hero-card:nth-child(2) { margin-top: 28px; }
+    .hero-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    /* Sections */
+    section { padding: 84px 0; }
+    .section-head {
+      max-width: 660px;
+      margin-bottom: 44px;
+    }
+    .section-head h2 {
+      font-size: clamp(2rem, 3.4vw, 3rem);
+      margin-bottom: 12px;
+    }
+    .section-head p { color: var(--muted); }
+
+    /* Especialidades */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+    }
+    .service-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .service-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Portfolio Tabs */
+    .portfolio-section { background: var(--bg-alt); }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .tab-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .tab-btn.active, .tab-btn:hover {
+      background: var(--ink);
+      color: #FFF;
+      border-color: var(--ink);
+    }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .work-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .work-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+    .work-thumb {
+      aspect-ratio: 4 / 5;
+      background: #E9E2D8;
+      overflow: hidden;
+      position: relative;
+    }
+    .work-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      transition: transform 0.4s ease;
+    }
+    .work-card:hover .work-thumb img { transform: scale(1.04); }
+    .work-info { padding: 16px 18px; }
+    .work-tag {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .work-info h3 {
+      font-size: 1.25rem;
+      margin-top: 4px;
+    }
+
+    /* Processo */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+    .step-badge {
+      display: inline-flex;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--bg-alt);
+      color: var(--accent-dark);
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .step-card h3 { font-size: 1.35rem; margin-bottom: 8px; }
+    .step-card p { font-size: 0.9rem; color: var(--muted); }
+
+    /* Avaliações */
+    .reviews-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .rating-score {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4rem;
+      line-height: 1;
+      color: var(--ink);
+    }
+    .stars { color: #C79B4B; font-size: 1.2rem; letter-spacing: 2px; margin: 8px 0; }
+    .review-list { display: grid; gap: 14px; }
+    .review-item {
+      padding: 16px 18px;
+      background: var(--bg);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    .review-author {
+      font-weight: 600;
+      font-size: 0.85rem;
+      margin-top: 6px;
+      color: var(--accent-dark);
+    }
+
+    /* Agendamento + Localização */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+    }
+    .form-card, .map-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+    }
+    .field { margin-bottom: 16px; }
+    .field label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      background: var(--bg);
+    }
+    .map-frame {
+      width: 100%;
+      height: 250px;
+      border: 0;
+      border-radius: 10px;
+      margin-top: 18px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--ink);
+      color: #EAE4DC;
+      padding: 48px 0 32px;
+      font-size: 0.9rem;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .footer-copy {
+      margin-top: 20px;
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.6);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* WhatsApp Flutuante */
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 50;
+      background: #1F1D1B;
+      color: #FFF;
+      padding: 13px 20px;
+      border-radius: 999px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.22);
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+    .wa-float:hover { background: var(--accent-dark); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 16, 14, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      max-width: 760px;
+      width: 100%;
+      background: var(--surface);
+      border-radius: var(--radius);
+      overflow: hidden;
+      position: relative;
+    }
+    .lightbox-inner img {
+      width: 100%;
+      max-height: 74vh;
+      object-fit: contain;
+      background: #141312;
+    }
+    .lightbox-caption {
+      padding: 16px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(0,0,0,0.65);
+      color: #FFF;
+      border: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hero-grid, .services-grid, .steps-grid, .reviews-box, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-collage { max-width: 460px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">Celest <span>Alfaiataria</span></a>
+      <nav class="nav-links">
+        <a href="#especialidades">Especialidades</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#agendamento">Contato</a>
+      </nav>
+      <a class="btn btn-primary" href="https://wa.me/5582996127483?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20atendimento%20na%20Celest%20Alfaiataria." target="_blank" rel="noopener">
+        Agendar no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Rio Largo (AL) • Maceió • Todo o Brasil</span>
+          <h1>Alfaiataria Feminina e Vestidos de Festa Sob Medida</h1>
+          <p>Modelagem exclusiva, tecidos selecionados e caimento impecável. Atendimento presencial em Rio Largo (AL) e on-line para Maceió e todo o Brasil.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/5582996127483?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Celest%20Alfaiataria%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener">
+              Agendar atendimento no WhatsApp
+            </a>
+            <a class="btn btn-outline" href="#portfolio">Ver portfólio</a>
+          </div>
+          <div class="hero-meta">
+            <span>★ 5,0 no Google (12 avaliações)</span>
+            <span>Atendimento presencial e on-line</span>
+            <span>Modelagem 100% exclusiva</span>
+          </div>
+        </div>
+
+        <div class="hero-collage">
+          <div class="hero-card">
+            <img src="imagens/vestido-festa-verde-oliva.jpg" alt="Vestido longo verde-oliva sob medida Celest Alfaiataria" onerror="handleImgError(this, 'Vestido Longo Verde-Oliva')" />
+          </div>
+          <div class="hero-card">
+            <img src="imagens/vestido-festa-azul-marinho.jpg" alt="Vestido longo azul-marinho drapeado sob medida Celest Alfaiataria" onerror="handleImgError(this, 'Vestido Azul-Marinho')" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Especialidades -->
+    <section id="especialidades">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Especialidades</span>
+          <h2>Peças desenvolvidas para valorizar cada ocasião</h2>
+          <p>Do vestido de gala à alfaiataria corporativa, cada criação nasce do zero com acabamento artesanal.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-num">01</div>
+            <h3>Vestidos de festa sob medida</h3>
+            <p>Criações exclusivas para formaturas, casamentos e eventos noturnos, com estrutura e caimento impecáveis.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-num">02</div>
+            <h3>Madrinhas e mães de noivos</h3>
+            <p>Paletas personalizadas, tecidos fluidos e modelagem pensada para conforto e elegância durante toda a celebração.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-num">03</div>
+            <h3>Alfaiataria feminina sob medida</h3>
+            <p>Blazers, calças, conjuntos e vestidos midi com corte preciso e versatilidade para o dia a dia e ocasiões especiais.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-num">04</div>
+            <h3>Uniformes corporativos sob medida</h3>
+            <p>Identidade visual traduzida em uniformes elegantes, duráveis e confortáveis para equipes e empresas.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-num">05</div>
+            <h3>Vestidos infantis e juvenis</h3>
+            <p>Modelos delicados sob medida para festas, aniversários e celebrações em família.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-num">06</div>
+            <h3>Modelagem exclusiva</h3>
+            <p>Criação de modelagem sob medida desenvolvida exclusivamente para cada cliente, garantindo estrutura e conforto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfólio -->
+    <section id="portfolio" class="portfolio-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Portfólio do Ateliê</span>
+          <h2>Criações por especialidade</h2>
+          <p>Explore as peças produzidas pela Celest Alfaiataria. Clique em qualquer foto para ampliar.</p>
+        </div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-filter="todos">Todos os Modelos</button>
+          <button class="tab-btn" data-filter="festa">Vestidos de Festa</button>
+          <button class="tab-btn" data-filter="madrinhas">Madrinhas e Mães</button>
+          <button class="tab-btn" data-filter="alfaiataria">Alfaiataria Sob Medida</button>
+          <button class="tab-btn" data-filter="corporativos">Uniformes Corporativos</button>
+          <button class="tab-btn" data-filter="juvenil">Infantil e Juvenil</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+
+        <div style="margin-top: 32px; text-align: center;">
+          <a class="btn btn-outline" href="https://www.instagram.com/celestalfaiataria/" target="_blank" rel="noopener">
+            Acompanhe mais criações no @celestalfaiataria
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section id="como-funciona">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Experiência Sob Medida</span>
+          <h2>Como funciona o seu atendimento</h2>
+          <p>Um processo acolhedor e transparente, pensado para quem busca exclusividade em Rio Largo, Maceió ou on-line.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-badge">1</div>
+            <h3>Agendamento</h3>
+            <p>Escolha entre atendimento presencial em nosso ateliê em Rio Largo ou consultoria on-line para todo o Brasil.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-badge">2</div>
+            <h3>Modelo e tecidos</h3>
+            <p>Definimos juntas o desenho, o caimento e a seleção de tecidos ideais para a sua ocasião.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-badge">3</div>
+            <h3>Modelagem e provas</h3>
+            <p>Desenvolvemos a modelagem exclusiva para as suas medidas e realizamos as provas com atenção a cada detalhe.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-badge">4</div>
+            <h3>Entrega artesanal</h3>
+            <p>Sua peça é entregue pronta, com acabamento impecável e conforto para você aproveitar o momento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Avaliações -->
+    <section id="avaliacoes" style="background: var(--bg-alt);">
+      <div class="container">
+        <div class="reviews-box">
+          <div>
+            <span class="eyebrow">Confiança no Google</span>
+            <div class="rating-score">5,0</div>
+            <div class="stars">★★★★★</div>
+            <p style="color: var(--muted); margin-bottom: 20px;">Baseado em 12 avaliações 5 estrelas de clientes atendidos pela Celest Alfaiataria no Google.</p>
+            <a class="btn btn-outline" href="https://www.google.com/search?q=Celest+Alfaiataria+Rio+Largo" target="_blank" rel="noopener">
+              Ver avaliações no Google
+            </a>
+          </div>
+          <div class="review-list">
+            <div class="review-item">
+              “Atendimento impecável, acabamento artesanal e caimento perfeito. Recomendo de olhos fechados!”
+              <div class="review-author">— Jéssica Beatriz • Avaliação 5★ no Google</div>
+            </div>
+            <div class="review-item">
+              “Excelente trabalho de alfaiataria sob medida em Rio Largo. Atenção aos detalhes do início ao fim.”
+              <div class="review-author">— Matheus Brendo • Avaliação 5★ no Google</div>
+            </div>
+            <div class="review-item">
+              “Modelagem exclusiva e tecidos maravilhosos. Superou todas as expectativas para o evento.”
+              <div class="review-author">— Renata Giovanna • Avaliação 5★ no Google</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agendamento e Localização -->
+    <section id="agendamento">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Contato e Localização</span>
+          <h2>Agende seu atendimento</h2>
+          <p>Preencha os dados abaixo para iniciar sua conversa diretamente no nosso WhatsApp.</p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="form-card" id="waForm">
+            <div class="field">
+              <label for="nome">Seu nome</label>
+              <input type="text" id="nome" required placeholder="Ex.: Maria Clara" />
+            </div>
+            <div class="field">
+              <label for="servico">Serviço desejado</label>
+              <select id="servico">
+                <option>Vestido de festa sob medida</option>
+                <option>Vestido para madrinha / mãe de noivos</option>
+                <option>Alfaiataria feminina sob medida</option>
+                <option>Uniformes corporativos sob medida</option>
+                <option>Vestido infantil / juvenil</option>
+                <option>Modelagem exclusiva</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="formato">Formato de atendimento</label>
+              <select id="formato">
+                <option>Presencial (Rio Largo - AL)</option>
+                <option>On-line (Maceió / Todo o Brasil)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensagem">Data do evento ou detalhes</label>
+              <textarea id="mensagem" rows="3" placeholder="Conte um pouco sobre a peça ou data desejada..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Enviar para o WhatsApp
+            </button>
+          </form>
+
+          <div class="map-card">
+            <h3 style="font-size: 1.6rem; margin-bottom: 12px;">Ateliê Celest Alfaiataria</h3>
+            <p style="color: var(--muted); font-size: 0.94rem; margin-bottom: 10px;">
+              <strong>Endereço:</strong> Av. Napoleão Viana, Nazareno — Rio Largo, AL
+            </p>
+            <p style="color: var(--muted); font-size: 0.94rem; margin-bottom: 10px;">
+              <strong>Horário:</strong> Seg. a Sex. 9h às 17h | Sáb. 9h às 14h
+            </p>
+            <p style="color: var(--muted); font-size: 0.94rem; margin-bottom: 10px;">
+              <strong>WhatsApp:</strong> (82) 99612-7483
+            </p>
+            <p style="color: var(--muted); font-size: 0.94rem;">
+              <strong>E-mail:</strong> celestalfaiataria@gmail.com
+            </p>
+
+            <iframe
+              class="map-frame"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Av.%20Napole%C3%A3o%20Viana%2C%20Nazareno%2C%20Rio%20Largo%20-%20AL&output=embed"
+              title="Mapa da Celest Alfaiataria em Rio Largo, AL">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="color: #FFF;">Celest <span style="color: #C7B299;">Alfaiataria</span></div>
+          <p style="margin-top: 8px; color: rgba(255,255,255,0.7); max-width: 340px;">
+            Alfaiataria feminina e vestidos de festa sob medida em Rio Largo (AL), Maceió e todo o Brasil.
+          </p>
+        </div>
+        <div>
+          <p><strong>Contato</strong></p>
+          <p><a href="https://wa.me/5582996127483" target="_blank" rel="noopener">WhatsApp: (82) 99612-7483</a></p>
+          <p><a href="https://www.instagram.com/celestalfaiataria/" target="_blank" rel="noopener">Instagram: @celestalfaiataria</a></p>
+          <p>E-mail: celestalfaiataria@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <span>© 2026 Celest Alfaiataria. Todos os direitos reservados.</span>
+        <span>celestalfaiataria.com.br</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/5582996127483?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20atendimento%20na%20Celest%20Alfaiataria." target="_blank" rel="noopener">
+    WhatsApp • Agendar
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">×</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption">
+        <div>
+          <div class="work-tag" id="lightboxTag"></div>
+          <strong id="lightboxTitle"></strong>
+        </div>
+        <a id="lightboxWa" class="btn btn-primary" href="#" target="_blank" rel="noopener">Quero um modelo assim</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const portfolioItems = [
+      { title: "Vestido Longo Verde-Oliva Corset", category: "festa", label: "Vestidos de Festa", img: "imagens/vestido-festa-verde-oliva.jpg" },
+      { title: "Vestido Longo Azul-Marinho Drapeado", category: "festa", label: "Vestidos de Festa", img: "imagens/vestido-festa-azul-marinho.jpg" },
+      { title: "Vestido Madrinha Verde-Musgo com Capa", category: "madrinhas", label: "Madrinhas e Mães", img: "imagens/vestido-madrinha-verde-musgo.jpg" },
+      { title: "Vestido Midi Vermelho Decote Quadrado", category: "alfaiataria", label: "Alfaiataria Sob Medida", img: "imagens/vestido-midi-vermelho.jpg" },
+      { title: "Vestido Juvenil Azul-Claro em Camadas", category: "juvenil", label: "Infantil e Juvenil", img: "imagens/vestido-juvenil-azul-claro.jpg" },
+      { title: "Conjunto Alfaiataria Feminina", category: "alfaiataria", label: "Alfaiataria Sob Medida", img: "imagens/alfaiataria-feminina-01.jpg" },
+      { title: "Blazer e Calça Sob Medida", category: "alfaiataria", label: "Alfaiataria Sob Medida", img: "imagens/alfaiataria-feminina-02.jpg" },
+      { title: "Uniforme Corporativo Executivo", category: "corporativos", label: "Uniformes Corporativos", img: "imagens/uniforme-corporativo-01.jpg" },
+      { title: "Linha Corporativa Personalizada", category: "corporativos", label: "Uniformes Corporativos", img: "imagens/uniforme-corporativo-02.jpg" },
+      { title: "Modelagem Exclusiva Sob Medida", category: "madrinhas", label: "Madrinhas e Mães", img: "imagens/modelagem-exclusiva-01.jpg" }
+    ];
+
+    function handleImgError(imgEl, label) {
+      imgEl.onerror = null;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750">
+        <rect width="600" height="750" fill="#EAE3D9"/>
+        <rect x="28" y="28" width="544" height="694" fill="none" stroke="#C8B9A6" stroke-width="2"/>
+        <text x="300" y="355" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#5A4A3A">Celest Alfaiataria</text>
+        <text x="300" y="395" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#8C6D4E">${label}</text>
+        <text x="300" y="435" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#8A8178">Adicione a foto na pasta /imagens</text>
+      </svg>`;
+      imgEl.src = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    const grid = document.getElementById("portfolioGrid");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxTag = document.getElementById("lightboxTag");
+    const lightboxTitle = document.getElementById("lightboxTitle");
+    const lightboxWa = document.getElementById("lightboxWa");
+
+    function renderPortfolio(filter) {
+      grid.innerHTML = "";
+      const filtered = filter === "todos" ? portfolioItems : portfolioItems.filter(i => i.category === filter);
+      filtered.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "work-card";
+        card.innerHTML = `
+          <div class="work-thumb">
+            <img src="${item.img}" alt="${item.title}" loading="lazy" />
+          </div>
+          <div class="work-info">
+            <div class="work-tag">${item.label}</div>
+            <h3>${item.title}</h3>
+          </div>
+        `;
+        const img = card.querySelector("img");
+        img.onerror = () => handleImgError(img, item.title);
+        card.addEventListener("click", () => {
+          lightboxImg.src = img.src;
+          lightboxImg.alt = item.title;
+          lightboxTag.textContent = item.label;
+          lightboxTitle.textContent = item.title;
+          lightboxWa.href = `https://wa.me/5582996127483?text=${encodeURIComponent("Olá! Vi o modelo '" + item.title + "' no site da Celest Alfaiataria e gostaria de saber mais.")}`;
+          lightbox.classList.add("open");
+          lightbox.setAttribute("aria-hidden", "false");
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderPortfolio(btn.dataset.filter);
+      });
+    });
+
+    document.getElementById("lightboxClose").addEventListener("click", () => {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+    });
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) {
+        lightbox.classList.remove("open");
+        lightbox.setAttribute("aria-hidden", "true");
+      }
+    });
+
+    document.getElementById("waForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nome = document.getElementById("nome").value.trim();
+      const servico = document.getElementById("servico").value;
+      const formato = document.getElementById("formato").value;
+      const msg = document.getElementById("mensagem").value.trim();
+      const texto = `Olá! Meu nome é ${nome}. Gostaria de agendar um atendimento na Celest Alfaiataria.%0A• Serviço: ${servico}%0A• Formato: ${formato}${msg ? "%0A• Detalhes: " + encodeURIComponent(msg) : ""}`;
+      window.open(`https://wa.me/5582996127483?text=${texto}`, "_blank");
+    });
+
+    renderPortfolio("todos");
+  </script>
+</body>
+</html>

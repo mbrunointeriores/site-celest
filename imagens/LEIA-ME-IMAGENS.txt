@@ -1,0 +1,18 @@
+PASTA DE IMAGENS - CELEST ALFAIATARIA
+=====================================
+
+Salve as 10 fotos das peças da Celest Alfaiataria dentro desta pasta (/imagens)
+com os nomes exatos abaixo para que elas apareçam automaticamente no site:
+
+1. vestido-festa-verde-oliva.jpg      (Vestido longo verde-oliva estilo corset - também usado na capa)
+2. vestido-festa-azul-marinho.jpg     (Vestido longo azul-marinho drapeado com fenda - também usado na capa)
+3. vestido-madrinha-verde-musgo.jpg   (Conjunto de madrinha verde-musgo com capa fluida)
+4. vestido-midi-vermelho.jpg          (Vestido midi vermelho de decote quadrado)
+5. vestido-juvenil-azul-claro.jpg     (Vestido azul-claro de um ombro só em camadas)
+6. alfaiataria-feminina-01.jpg        (Conjunto de alfaiataria feminina sob medida)
+7. alfaiataria-feminina-02.jpg        (Blazer e calça em modelagem exclusiva)
+8. uniforme-corporativo-01.jpg        (Uniforme corporativo executivo sob medida)
+9. uniforme-corporativo-02.jpg        (Linha corporativa personalizada)
+10. modelagem-exclusiva-01.jpg        (Peça de modelagem exclusiva / madrinhas)
+
+DICA: Prefira os arquivos originais em alta resolução (sem ícones de captura de tela do Instagram).
